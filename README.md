@@ -38,22 +38,22 @@ Total: **66,628** lines of code across **396** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 115 · **Forks**: 4 · **Open issues**: 5 · **Contributors**: 2
+- **Stars**: 116 · **Forks**: 4 · **Open issues**: 5 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 230
+- **Releases**: 10 · **Merged PRs**: 2 · **Open PRs**: 1 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 230
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 10 | 2 | 0 | 5 | 0 | 230 |
-| last60d | 2026-10-10 | 10 | 2 | 0 | 5 | 0 | 230 |
-| 90d | 2026-09-10 | 10 | 2 | 0 | 5 | 0 | 230 |
-| last180d | 2026-06-12 | 10 | 2 | 0 | 5 | 0 | 230 |
-| 360d | 2025-12-14 | 10 | 2 | 0 | 5 | 0 | 230 |
-| last720d | 2024-12-19 | 10 | 2 | 0 | 5 | 0 | 230 |
+| 30d | 2026-11-10 | 10 | 2 | 1 | 5 | 0 | 230 |
+| last60d | 2026-10-11 | 10 | 2 | 1 | 5 | 0 | 230 |
+| 90d | 2026-09-11 | 10 | 2 | 1 | 5 | 0 | 230 |
+| last180d | 2026-06-13 | 10 | 2 | 1 | 5 | 0 | 230 |
+| 360d | 2025-12-15 | 10 | 2 | 1 | 5 | 0 | 230 |
+| last720d | 2024-12-20 | 10 | 2 | 1 | 5 | 0 | 230 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for vl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:05:38Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:28:04Z._
