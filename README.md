@@ -14,11 +14,11 @@ x install vl
 
 ## Code insight
 
-Total: **72,152** lines of code across **429** files in the top 5 languages.
+Total: **72,014** lines of code across **430** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 67,089 | 1,021 | 3,772 | 384 |
+| Go | 66,951 | 1,024 | 3,768 | 385 |
 | Json | 2,471 | 0 | 0 | 15 |
 | TypeScript | 1,132 | 17 | 109 | 15 |
 | Tsx | 725 | 0 | 56 | 14 |
@@ -33,7 +33,7 @@ Total: **72,152** lines of code across **429** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.0` (2026-12-11)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-24
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **72,152** lines of code across **429** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 234
+- **Releases**: 11 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 235
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 2 | 0 | 4 | 0 | 27 |
-| last60d | 2026-10-24 | 11 | 2 | 0 | 5 | 0 | 234 |
-| 90d | 2026-09-24 | 11 | 2 | 0 | 5 | 0 | 234 |
-| last180d | 2026-06-26 | 11 | 2 | 0 | 5 | 0 | 234 |
-| 360d | 2025-12-28 | 11 | 2 | 0 | 5 | 0 | 234 |
-| last720d | 2025-01-02 | 11 | 2 | 0 | 5 | 0 | 234 |
+| 30d | 2026-11-24 | 5 | 2 | 0 | 4 | 0 | 28 |
+| last60d | 2026-10-25 | 11 | 2 | 0 | 5 | 0 | 235 |
+| 90d | 2026-09-25 | 11 | 2 | 0 | 5 | 0 | 235 |
+| last180d | 2026-06-27 | 11 | 2 | 0 | 5 | 0 | 235 |
+| 360d | 2025-12-29 | 11 | 2 | 0 | 5 | 0 | 235 |
+| last720d | 2025-01-03 | 11 | 2 | 0 | 5 | 0 | 235 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for vl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:04:03Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:07:15Z._
