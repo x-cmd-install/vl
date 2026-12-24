@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 722,
       "digest": "sha256:b03993a6ad3b21755f9f7f2d07b315dcc9a52c76d1c252aeb799bce81fccf243",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-11T15:46:29Z",
       "updated_at": "2026-12-11T15:46:30Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.4.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1980,
       "digest": "sha256:b8bc2ed70039e91b7455eac9c9862961fdfdb8caad964c935dec54b78f8f00d6",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-11T15:46:29Z",
       "updated_at": "2026-12-11T15:46:29Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.4.0/install.sh"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5331467,
       "digest": "sha256:f9a505f3ff3b1ba71d96425bbf2089380d035a829f47af6e48e359d2b4d013a5",
-      "download_count": 28,
+      "download_count": 30,
       "created_at": "2026-12-11T15:46:28Z",
       "updated_at": "2026-12-11T15:46:29Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_linux_x86_64.tar.gz"
