@@ -14,14 +14,14 @@ x install vl
 
 ## Code insight
 
-Total: **72,014** lines of code across **430** files in the top 5 languages.
+Total: **74,679** lines of code across **439** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 66,951 | 1,024 | 3,768 | 385 |
-| Json | 2,471 | 0 | 0 | 15 |
+| Go | 69,594 | 1,113 | 3,929 | 394 |
+| Json | 2,491 | 0 | 0 | 15 |
 | TypeScript | 1,132 | 17 | 109 | 15 |
-| Tsx | 725 | 0 | 56 | 14 |
+| Tsx | 727 | 0 | 56 | 14 |
 | Css | 254 | 1 | 69 | 1 |
 
 ## Source
@@ -32,7 +32,7 @@ Total: **72,014** lines of code across **430** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.4.0` (2026-12-11)
+- **Latest**: `v0.5.0` (2026-12-24)
 - **Last commit**: 2026-12-24
 - **Assets in release**: 9
 
@@ -42,32 +42,32 @@ Total: **72,014** lines of code across **430** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 235
+- **Releases**: 12 · **Merged PRs**: 2 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 239
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 5 | 2 | 0 | 4 | 0 | 28 |
-| last60d | 2026-10-25 | 11 | 2 | 0 | 5 | 0 | 235 |
-| 90d | 2026-09-25 | 11 | 2 | 0 | 5 | 0 | 235 |
-| last180d | 2026-06-27 | 11 | 2 | 0 | 5 | 0 | 235 |
-| 360d | 2025-12-29 | 11 | 2 | 0 | 5 | 0 | 235 |
-| last720d | 2025-01-03 | 11 | 2 | 0 | 5 | 0 | 235 |
+| 30d | 2026-11-26 | 6 | 2 | 0 | 4 | 0 | 32 |
+| last60d | 2026-10-27 | 12 | 2 | 0 | 5 | 0 | 239 |
+| 90d | 2026-09-27 | 12 | 2 | 0 | 5 | 0 | 239 |
+| last180d | 2026-06-29 | 12 | 2 | 0 | 5 | 0 | 239 |
+| 360d | 2025-12-31 | 12 | 2 | 0 | 5 | 0 | 239 |
+| last720d | 2025-01-05 | 12 | 2 | 0 | 5 | 0 | 239 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/foursmith/vl/releases/download/v0.4.0/checksums.txt) | 722 B | `other` |
-| [install.ps1](https://github.com/foursmith/vl/releases/download/v0.4.0/install.ps1) | 4.2 KiB | `other` |
-| [install.sh](https://github.com/foursmith/vl/releases/download/v0.4.0/install.sh) | 1.9 KiB | `other` |
-| [vl_0.4.0_darwin_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_darwin_arm64.tar.gz) | 4.8 MiB | `native/darwin/arm64` |
-| [vl_0.4.0_darwin_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_darwin_x86_64.tar.gz) | 5.1 MiB | `native/darwin/x64` |
-| [vl_0.4.0_linux_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_linux_arm64.tar.gz) | 4.6 MiB | `native/linux/arm64` |
-| [vl_0.4.0_linux_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_linux_x86_64.tar.gz) | 5.1 MiB | `native/linux/x64` |
-| [vl_0.4.0_windows_arm64.zip](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
-| [vl_0.4.0_windows_x86_64.zip](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/foursmith/vl/releases/download/v0.5.0/checksums.txt) | 722 B | `other` |
+| [install.ps1](https://github.com/foursmith/vl/releases/download/v0.5.0/install.ps1) | 4.2 KiB | `other` |
+| [install.sh](https://github.com/foursmith/vl/releases/download/v0.5.0/install.sh) | 1.9 KiB | `other` |
+| [vl_0.5.0_darwin_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
+| [vl_0.5.0_darwin_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_darwin_x86_64.tar.gz) | 5.2 MiB | `native/darwin/x64` |
+| [vl_0.5.0_linux_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_linux_arm64.tar.gz) | 4.7 MiB | `native/linux/arm64` |
+| [vl_0.5.0_linux_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_linux_x86_64.tar.gz) | 5.2 MiB | `native/linux/x64` |
+| [vl_0.5.0_windows_arm64.zip](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
+| [vl_0.5.0_windows_x86_64.zip](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_windows_x86_64.zip) | 5.3 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for vl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:07:15Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:47:11Z._

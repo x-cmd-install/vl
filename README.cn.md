@@ -14,14 +14,14 @@ x install vl
 
 ## 代码洞察
 
-合计: **72,014** 行代码（覆盖前 5 种语言、共 **430** 个文件）。
+合计: **74,679** 行代码（覆盖前 5 种语言、共 **439** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 66,951 | 1,024 | 3,768 | 385 |
-| Json | 2,471 | 0 | 0 | 15 |
+| Go | 69,594 | 1,113 | 3,929 | 394 |
+| Json | 2,491 | 0 | 0 | 15 |
 | TypeScript | 1,132 | 17 | 109 | 15 |
-| Tsx | 725 | 0 | 56 | 14 |
+| Tsx | 727 | 0 | 56 | 14 |
 | Css | 254 | 1 | 69 | 1 |
 
 ## 源代码
@@ -32,7 +32,7 @@ x install vl
 
 ## 发布
 
-- **最新版本**: `v0.4.0` (2026-12-11)
+- **最新版本**: `v0.5.0` (2026-12-24)
 - **最近提交**: 2026-12-24
 - **Release 含资产**: 9 个
 
@@ -42,32 +42,32 @@ x install vl
 
 ## 累计统计
 
-- **发布数**: 11 · **已合并 PR**: 2 · **开放 PR**: 0 · **已关闭 issue**: 5 · **开放 issue**: 0 · **提交数**: 235
+- **发布数**: 12 · **已合并 PR**: 2 · **开放 PR**: 0 · **已关闭 issue**: 5 · **开放 issue**: 0 · **提交数**: 239
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 5 | 2 | 0 | 4 | 0 | 28 |
-| last60d | 2026-10-25 | 11 | 2 | 0 | 5 | 0 | 235 |
-| 90d | 2026-09-25 | 11 | 2 | 0 | 5 | 0 | 235 |
-| last180d | 2026-06-27 | 11 | 2 | 0 | 5 | 0 | 235 |
-| 360d | 2025-12-29 | 11 | 2 | 0 | 5 | 0 | 235 |
-| last720d | 2025-01-03 | 11 | 2 | 0 | 5 | 0 | 235 |
+| 30d | 2026-11-26 | 6 | 2 | 0 | 4 | 0 | 32 |
+| last60d | 2026-10-27 | 12 | 2 | 0 | 5 | 0 | 239 |
+| 90d | 2026-09-27 | 12 | 2 | 0 | 5 | 0 | 239 |
+| last180d | 2026-06-29 | 12 | 2 | 0 | 5 | 0 | 239 |
+| 360d | 2025-12-31 | 12 | 2 | 0 | 5 | 0 | 239 |
+| last720d | 2025-01-05 | 12 | 2 | 0 | 5 | 0 | 239 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/foursmith/vl/releases/download/v0.4.0/checksums.txt) | 722 B | `other` |
-| [install.ps1](https://github.com/foursmith/vl/releases/download/v0.4.0/install.ps1) | 4.2 KiB | `other` |
-| [install.sh](https://github.com/foursmith/vl/releases/download/v0.4.0/install.sh) | 1.9 KiB | `other` |
-| [vl_0.4.0_darwin_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_darwin_arm64.tar.gz) | 4.8 MiB | `native/darwin/arm64` |
-| [vl_0.4.0_darwin_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_darwin_x86_64.tar.gz) | 5.1 MiB | `native/darwin/x64` |
-| [vl_0.4.0_linux_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_linux_arm64.tar.gz) | 4.6 MiB | `native/linux/arm64` |
-| [vl_0.4.0_linux_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_linux_x86_64.tar.gz) | 5.1 MiB | `native/linux/x64` |
-| [vl_0.4.0_windows_arm64.zip](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
-| [vl_0.4.0_windows_x86_64.zip](https://github.com/foursmith/vl/releases/download/v0.4.0/vl_0.4.0_windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/foursmith/vl/releases/download/v0.5.0/checksums.txt) | 722 B | `other` |
+| [install.ps1](https://github.com/foursmith/vl/releases/download/v0.5.0/install.ps1) | 4.2 KiB | `other` |
+| [install.sh](https://github.com/foursmith/vl/releases/download/v0.5.0/install.sh) | 1.9 KiB | `other` |
+| [vl_0.5.0_darwin_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
+| [vl_0.5.0_darwin_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_darwin_x86_64.tar.gz) | 5.2 MiB | `native/darwin/x64` |
+| [vl_0.5.0_linux_arm64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_linux_arm64.tar.gz) | 4.7 MiB | `native/linux/arm64` |
+| [vl_0.5.0_linux_x86_64.tar.gz](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_linux_x86_64.tar.gz) | 5.2 MiB | `native/linux/x64` |
+| [vl_0.5.0_windows_arm64.zip](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
+| [vl_0.5.0_windows_x86_64.zip](https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_windows_x86_64.zip) | 5.3 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ vl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:07:16Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:47:12Z._
