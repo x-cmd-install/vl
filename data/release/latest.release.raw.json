@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 722,
       "digest": "sha256:1bab8a81679168c38af5c8bcab1756bd70a6872fe01182643ccc70e2196a9801",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-24T11:34:05Z",
       "updated_at": "2026-12-24T11:34:06Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.5.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1980,
       "digest": "sha256:1444e70fc5cfe43f4e70b4a7cc90744a486519e0bfbd2fa335e022a136670b9b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-24T11:34:05Z",
       "updated_at": "2026-12-24T11:34:06Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.5.0/install.sh"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5091833,
       "digest": "sha256:ffeebea31b0ea5b70afb8824c2fa2d68a35d3bd3d2e4857d6ab63b94fdb3daca",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-24T11:34:04Z",
       "updated_at": "2026-12-24T11:34:05Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5438694,
       "digest": "sha256:3f85fbb984f0f8c2f2ee859a79414c60dd71929f5882d7e429753136abb420b6",
-      "download_count": 6,
+      "download_count": 15,
       "created_at": "2026-12-24T11:34:04Z",
       "updated_at": "2026-12-24T11:34:05Z",
       "browser_download_url": "https://github.com/foursmith/vl/releases/download/v0.5.0/vl_0.5.0_linux_x86_64.tar.gz"
