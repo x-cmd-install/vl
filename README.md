@@ -48,12 +48,12 @@ Total: **74,682** lines of code across **439** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 2 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-31 | 12 | 2 | 0 | 5 | 0 | 240 |
-| 90d | 2026-10-01 | 12 | 2 | 0 | 5 | 0 | 240 |
-| last180d | 2026-07-03 | 12 | 2 | 0 | 5 | 0 | 240 |
-| 360d | 2026-01-04 | 12 | 2 | 0 | 5 | 0 | 240 |
-| last720d | 2025-01-09 | 12 | 2 | 0 | 5 | 0 | 240 |
+| 30d | 2026-12-01 | 3 | 2 | 0 | 0 | 0 | 17 |
+| last60d | 2026-11-01 | 12 | 2 | 0 | 5 | 0 | 240 |
+| 90d | 2026-10-02 | 12 | 2 | 0 | 5 | 0 | 240 |
+| last180d | 2026-07-04 | 12 | 2 | 0 | 5 | 0 | 240 |
+| 360d | 2026-01-05 | 12 | 2 | 0 | 5 | 0 | 240 |
+| last720d | 2025-01-10 | 12 | 2 | 0 | 5 | 0 | 240 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for vl lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:52Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:44:56Z._
